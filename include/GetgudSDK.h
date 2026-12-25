@@ -51,8 +51,8 @@ namespace GetgudSDK {
 	GETGUDSDK_API bool SendAction(BaseActionData* action);
 	GETGUDSDK_API bool SendAffectAction(const std::string& matchGuid,
 		long long actionTimeEpoch,
-		const std::string& affectGuid,
 		const std::string& playerGuid,
+		const std::string& affectGuid,
 		AffectState affectState);
 	GETGUDSDK_API bool SendCustomEventAction(const std::string& matchGuid,
 		long long actionTimeEpoch,
